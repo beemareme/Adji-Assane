@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mariage d’Adji Fatou &amp; Assane</title>
+<meta name="description" content="Vous êtes invité(e) au mariage d’Adji Fatou et Assane, le samedi 26 décembre 2026 à Thiaroye Azur.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#3D2436;--plum2:#2c1927;--cream:#FBF3EE;--sand:#F4E4DC;--rose:#C97B84;--rose-deep:#A5525F;--gold:#C9A468;--soft:#6E5468;--line:rgba(201,164,104,.35)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--plum2);color:var(--cream);font-family:'Manrope',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;text-align:center}
+h1,h2,h3,.display{font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:-.01em}
+em{font-style:italic;color:var(--gold)}
+a{color:inherit;text-decoration:none}
+.eyebrow{text-transform:uppercase;letter-spacing:.3em;font-size:11.5px;font-weight:700;color:var(--gold)}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:26px auto;width:200px}
+.orn:before,.orn:after{content:"";flex:1;height:1px;background:var(--line)}
+.orn i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font:700 13.5px 'Manrope',sans-serif;letter-spacing:.06em;transition:.25s;cursor:pointer;border:1.5px solid var(--gold);color:var(--cream);background:transparent}
+.btn:hover{background:var(--gold);color:var(--plum)}
+.btn.fill{background:var(--gold);color:var(--plum)}
+.btn.fill:hover{background:var(--cream)}
+.btn.dark{color:var(--plum);border-color:var(--plum)}
+.btn.dark:hover{background:var(--plum);color:var(--cream)}
+.btn.dark.fill{background:var(--plum);color:var(--cream)}
+.btn.dark.fill:hover{background:var(--rose-deep);border-color:var(--rose-deep)}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+/* rideau d'ouverture */
+#gate{position:fixed;inset:0;z-index:100;display:flex}
+#gate .half{flex:1;background:var(--plum);transition:transform 1.3s cubic-bezier(.7,0,.2,1);position:relative}
+#gate .half:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(201,164,104,.12),transparent 65%)}
+#gate .l{border-right:1px solid var(--line)}
+#gate.open .l{transform:translateX(-101%)}
+#gate.open .r{transform:translateX(101%)}
+#gate.gone{display:none}
+.seal-wrap{position:fixed;inset:0;z-index:101;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .5s;padding:24px}
+.seal-wrap.hide{opacity:0;pointer-events:none}
+.seal{width:132px;height:132px;border-radius:50%;border:none;cursor:pointer;color:var(--cream);background:radial-gradient(circle at 35% 30%,#d58a93,var(--rose-deep) 70%);box-shadow:0 0 0 6px rgba(201,164,104,.25),0 20px 50px rgba(0,0,0,.45);font:italic 500 38px 'Fraunces',serif;animation:beat 2.4s ease-in-out infinite}
+.seal:before{content:"";position:absolute}
+@keyframes beat{50%{transform:scale(1.05)}}
+.seal-wrap h2{font-size:clamp(28px,7vw,40px)}
+/* hero */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 22px;background:radial-gradient(ellipse at 50% 0%,#52324a 0%,var(--plum) 55%,var(--plum2) 100%)}
+.arch{width:min(100%,400px);border:1px solid var(--line);border-radius:200px 200px 14px 14px;padding:84px 24px 52px;position:relative}
+.arch:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,164,104,.16);border-radius:inherit;pointer-events:none}
+.hero h1{font-size:clamp(46px,12vw,66px);line-height:1.04;margin:20px 0 6px}
+.hero .date{display:flex;justify-content:center;align-items:center;gap:14px;margin:24px 0 4px}
+.date b{font:400 56px 'Fraunces',serif;line-height:1}
+.date span{border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:2px 10px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.hero .place{font:italic 400 22px 'Fraunces',serif;margin-top:6px}
+.cd{display:flex;justify-content:center;gap:14px;margin-top:30px}
+.cd div{min-width:56px}.cd b{display:block;font:400 30px 'Fraunces',serif;color:var(--gold)}.cd small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#cdb3bf}
+.scroll{margin-top:34px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#cdb3bf;animation:p 2.4s infinite}
+@keyframes p{50%{opacity:.35}}
+/* programme */
+.prog{background:var(--cream);color:var(--plum);padding:96px 22px}
+.prog h2,.place-s h2{font-size:clamp(34px,7vw,48px);margin:14px 0 0}
+.prog em,.place-s em{color:var(--rose-deep)}
+.tl{max-width:420px;margin:46px auto 0;position:relative;text-align:left;padding-left:56px}
+.tl:before{content:"";position:absolute;left:19px;top:6px;bottom:6px;width:1px;background:linear-gradient(180deg,var(--gold),var(--rose))}
+.step{position:relative;margin-bottom:46px}
+.step:last-child{margin-bottom:0}
+.dot{position:absolute;left:-56px;top:0;width:40px;height:40px;border-radius:50%;background:var(--plum);display:flex;align-items:center;justify-content:center;font:italic 500 15px 'Fraunces',serif;color:var(--gold)}
+.step .tag{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-deep)}
+.step h3{font-size:30px;margin:4px 0 6px}
+.step p{color:var(--soft);font-size:15.5px}
+/* lieu */
+.place-s{background:var(--sand);color:var(--plum);padding:96px 22px 70px}
+.place-s p.lead{color:var(--soft);max-width:440px;margin:16px auto 0;font-size:16px}
+footer{background:var(--plum2);padding:56px 22px 72px}
+footer .display{font:italic 400 30px 'Fraunces',serif;color:var(--cream);display:block}
+footer p{color:#cdb3bf;font-size:14px;margin-top:8px}
+.rv{opacity:0;transform:translateY(20px);transition:.9s}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div id="gate"><div class="half l"></div><div class="half r"></div></div>
+<div class="seal-wrap" id="sealWrap">
+  <p class="eyebrow">Vous êtes invité(e)</p>
+  <button class="seal" id="seal" aria-label="Ouvrir l’invitation">A&amp;A</button>
+  <h2>Adji Fatou <em>&amp;</em> Assane</h2>
+  <p class="eyebrow" style="letter-spacing:.2em">Touchez le sceau pour ouvrir</p>
+</div>
+
+<main>
+  <header class="hero">
+    <div class="arch">
+      <p class="eyebrow">Avec la bénédiction<br>de nos familles</p>
+      <h1>Adji Fatou<br><em>&amp;</em><br>Assane</h1>
+      <p class="eyebrow">Vous invitent à leur mariage</p>
+      <div class="date"><span>Samedi</span><b>26</b><span>Décembre</span></div>
+      <p class="eyebrow">2026</p>
+      <div class="orn"><i></i></div>
+      <p class="place">Thiaroye Azur</p>
+      <div class="cd" id="cd"></div>
+    </div>
+    <p class="scroll">Faites défiler</p>
+  </header>
+
+  <section class="prog">
+    <p class="eyebrow" style="color:var(--rose-deep)">Programme</p>
+    <h2>Une journée de <em>fête</em></h2>
+    <div class="tl">
+      <div class="step rv"><div class="dot">I</div><span class="tag">Toute la journée</span><h3>Yendou</h3><p>Du matin au soir, partageons la joie, les retrouvailles et les festivités.</p></div>
+      <div class="step rv"><div class="dot">II</div><span class="tag">19h00</span><h3>Réception</h3><p>La soirée de mariage se prolonge jusque tard dans la nuit.</p></div>
+    </div>
+  </section>
+
+  <section class="place-s">
+    <p class="eyebrow" style="color:var(--rose-deep)">Le lieu</p>
+    <h2>Thiaroye <em>Azur</em></h2>
+    <p class="lead">Samedi 26 décembre 2026, Dakar, Sénégal.</p>
+    <div class="cta">
+      <a class="btn dark fill" href="https://maps.google.com/maps?q=14.74559211730957%2C-17.361059188842773&z=17&hl=en" target="_blank" rel="noopener">Voir l’itinéraire</a>
+      <a class="btn dark" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mariage+d%27Adji+Fatou+%26+Assane&dates=20261226/20261227&location=Thiaroye+Azur%2C+Dakar&details=Yendou+toute+la+journ%C3%A9e%2C+r%C3%A9ception+%C3%A0+19h" target="_blank" rel="noopener">Ajouter à mon agenda</a>
+    </div>
+  </section>
+
+  <footer><span class="display">Adji Fatou &amp; Assane</span><p>Votre présence sera notre plus beau cadeau.</p></footer>
+</main>
+
+<script>
+(function(){
+  var gate=document.getElementById('gate'),wrap=document.getElementById('sealWrap'),seal=document.getElementById('seal');
+  seal.addEventListener('click',function(){
+    wrap.classList.add('hide');gate.classList.add('open');
+    setTimeout(function(){gate.classList.add('gone')},1500);
+  });
+  var target=new Date(2026,11,26,0,0,0).getTime(),cd=document.getElementById('cd');
+  function tick(){
+    var d=target-Date.now();
+    if(d<=0){cd.innerHTML='<p class="display" style="font-size:26px;color:#C9A468">C’est le grand jour !</p>';return}
+    var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4),s=Math.floor(d%6e4/1e3);
+    cd.innerHTML=[[j,'Jours'],[h,'Heures'],[m,'Min'],[s,'Sec']].map(function(x){return '<div><b>'+x[0]+'</b><small>'+x[1]+'</small></div>'}).join('');
+  }
+  tick();setInterval(tick,1000);
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.25});els.forEach(function(el){io.observe(el)})}
+  else els.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
